@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Board Game Picker — Game Night Decider</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" id="brand-btn" title="Back to Collection">
+        <span class="brand-icon" aria-hidden="true">🎲</span>
+        <span class="brand-name">Board Game Picker</span>
+      </button>
+      <nav class="topbar-nav" id="topbar-nav" aria-label="Primary">
+        <button type="button" class="nav-pill active" data-screen="collection" id="nav-collection">
+          My Collection <span class="nav-count" id="nav-coll-count">0</span>
+        </button>
+        <button type="button" class="nav-pill" data-screen="setup" id="nav-setup">
+          Game Night
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main" id="app-main">
+    <div id="loading-banner" class="loading-banner">
+      <div class="spinner" aria-hidden="true"></div>
+      <span>Loading board game database…</span>
+    </div>
+
+    <section id="screen-collection" class="screen hidden" aria-label="My Collection"></section>
+    <section id="screen-setup" class="screen hidden" aria-label="Game Night Setup"></section>
+    <section id="screen-curtain" class="screen hidden" aria-label="Privacy Handoff"></section>
+    <section id="screen-quiz" class="screen hidden" aria-label="Private Questionnaire"></section>
+    <section id="screen-results" class="screen hidden" aria-label="Game Night Results"></section>
+  </main>
+
+  <!-- Modal Host -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modal-card"></div>
+  </div>
+
+  <!-- Toast Host -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <footer class="app-footer" id="app-footer">
+    <p>
+      Offline-capable, zero-tracking board game picker. Private answers stay in memory only.
+    </p>
+    <p class="footer-credit">
+      Game data derived from Kaggle: <em>Board Game Database from BoardGameGeek</em> by <code>threnjen</code> (data from BoardGameGeek), licensed under
+      <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.
+    </p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

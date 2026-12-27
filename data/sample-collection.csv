@@ -1,0 +1,29 @@
+objectname,objectid,rating,numplays,weight,own,fortrade,want,wanttobuy,wanttoplay,prevowned,preordered,wishlist,wishlistpriority,wishlistcomment,comment,conditiontext,haspartslist,wantpartslist,collid,baverage,average,avgweight,rank,numowned,objecttype,originalname,minplayers,maxplayers,playingtime,maxplaytime,minplaytime,yearpublished,bggrecplayers,bggbestplayers,bggrecagerange,bgglanguagedependence,publisherid,imageid,year,language,other,itemtype
+Catan,13,N/A,25,,1,,,,,,,,,,,,,,1000,6.95,7.1,2.29,,190000,thing,Catan,3,4,120,120,60,1995,"3,4",4,,,,,,,,standalone
+Ticket to Ride,9209,N/A,12,,1,,,,,,,,,,,,,,1001,7.3,7.4,1.83,,120000,thing,Ticket to Ride,2,5,60,60,30,2004,"2,3,4,5",4,,,,,,,,standalone
+Wingspan,266192,N/A,8,,1,,,,,,,,,,,,,,1002,7.9,8.05,2.45,,95000,thing,Wingspan,1,5,70,70,40,2019,"1,2,3,4",3,,,,,,,,standalone
+Codenames,178900,N/A,30,,1,,,,,,,,,,,,,,1003,7.4,7.6,1.27,,100000,thing,Codenames,2,8,15,15,15,2015,"4,5,6,7,8",6,,,,,,,,standalone
+Pandemic,30549,N/A,6,,1,,,,,,,,,,,,,,1004,7.5,7.6,2.4,,160000,thing,Pandemic,2,4,45,45,45,2008,"2,3,4",4,,,,,,,,standalone
+Azul,230802,N/A,10,,1,,,,,,,,,,,,,,1005,7.65,7.75,1.76,,90000,thing,Azul,2,4,45,45,30,2017,"2,3,4",2,,,,,,,,standalone
+7 Wonders,68448,N/A,1,,1,,,,,,,,,,,,,,1006,7.6,7.7,2.32,,110000,thing,7 Wonders,2,7,30,30,30,2010,"3,4,5,6,7",4,,,,,,,,standalone
+Terraforming Mars,167791,N/A,3,,1,,,,,,,,,,,,,,1007,8.2,8.4,3.26,,110000,thing,Terraforming Mars,1,5,150,150,90,2016,"1,2,3,4",3,,,,,,,,standalone
+Lords of Waterdeep,110327,N/A,2,,1,,,,,,,,,,,,,,1008,7.6,7.7,2.45,,70000,thing,Lords of Waterdeep,2,5,120,120,60,2012,"2,3,4,5",4,,,,,,,,standalone
+Splendor,148228,N/A,1,,1,,,,,,,,,,,,,,1009,7.3,7.4,1.79,,85000,thing,Splendor,2,4,30,30,30,2014,"2,3,4",3,,,,,,,,standalone
+The Resistance: Avalon,128882,N/A,1,,1,,,,,,,,,,,,,,1010,7.4,7.6,1.75,,55000,thing,The Resistance: Avalon,5,10,30,30,30,2012,"6,7,8,9,10",7,,,,,,,,standalone
+Dixit,39856,N/A,1,,1,,,,,,,,,,,,,,1011,7.1,7.2,1.2,,80000,thing,Dixit,3,6,30,30,30,2008,"4,5,6",6,,,,,,,,standalone
+Spirit Island,162886,N/A,0,,1,,,,,,,,,,,,,,1012,8.1,8.35,4.06,,60000,thing,Spirit Island,1,4,120,120,90,2017,"1,2,3",2,,,,,,,,standalone
+Root,237182,N/A,0,,1,,,,,,,,,,,,,,1013,7.9,8.1,3.7,,55000,thing,Root,2,4,90,90,60,2018,"3,4",4,,,,,,,,standalone
+King of Tokyo,70323,N/A,1,,1,,,,,,,,,,,,,,1014,7.1,7.2,1.49,,90000,thing,King of Tokyo,2,6,30,30,30,2011,"3,4,5,6",4,,,,,,,,standalone
+Carcassonne,822,N/A,1,,1,,,,,,,,,,,,,,1015,7.3,7.4,1.9,,140000,thing,Carcassonne,2,5,45,45,30,2000,"2,3,4",2,,,,,,,,standalone
+Everdell,199792,N/A,1,,1,,,,,,,,,,,,,,1016,7.8,8,2.8,,50000,thing,Everdell,1,4,80,80,40,2018,"1,2,3,4",2,,,,,,,,standalone
+Sushi Go Party!,192291,N/A,1,,1,,,,,,,,,,,,,,1017,7.2,7.4,1.2,,45000,thing,Sushi Go Party!,2,8,20,20,20,2016,"3,4,5,6,7,8",5,,,,,,,,standalone
+Dead of Winter: A Crossroads Game,150376,N/A,1,,1,,,,,,,,,,,,,,1018,7.4,7.5,3.2,,55000,thing,Dead of Winter: A Crossroads Game,2,5,120,120,60,2014,"3,4,5",4,,,,,,,,standalone
+Santorini,194655,N/A,1,,1,,,,,,,,,,,,,,1019,7.3,7.5,1.7,,40000,thing,Santorini,2,4,20,20,20,2016,2,2,,,,,,,,standalone
+Just One,254640,N/A,1,,1,,,,,,,,,,,,,,1020,7.3,7.6,1.05,,40000,thing,Just One,3,7,20,20,20,2018,"4,5,6,7",6,,,,,,,,standalone
+The Crew: The Quest for Planet Nine,284083,N/A,1,,1,,,,,,,,,,,,,,1021,7.6,7.9,2,,40000,thing,The Crew: The Quest for Planet Nine,2,5,20,20,20,2019,"3,4,5",4,,,,,,,,standalone
+Cascadia,295947,N/A,1,,1,,,,,,,,,,,,,,1022,7.6,7.9,1.85,,30000,thing,Cascadia,1,4,45,45,30,2021,"1,2,3,4",2,,,,,,,,standalone
+Sheriff of Nottingham,157969,N/A,1,,1,,,,,,,,,,,,,,1023,6.9,7.1,1.65,,40000,thing,Sheriff of Nottingham,3,5,60,60,60,2014,"4,5",5,,,,,,,,standalone
+Sky Team,373106,,4,,1,,,,,,,,,,,,,,1024,7.4,7.9,1.95,,,thing,,2,2,15,15,15,2023,2,2,,,,,,,,standalone
+Heat: Pedal to the Metal,366013,,0,,1,,,,,,,,,,,,,,1025,7.7,8,2.2,,,thing,,1,6,60,60,30,2022,"3,4,5,6","5,6",,,,,,,,standalone
+Wingspan: European Expansion,290837,,1,,1,,,,,,,,,,,,,,1026,,,2.5,,,,,1,5,70,,,2019,,,,,,,,,,expansion
+Gloomhaven,174430,,0,,0,,,,,,,1,,,,,,,1027,,,,,,,,1,4,,,,,,,,,,,,,,standalone

@@ -1,0 +1,7 @@
+data/raw/
+data/*.csv
+!data/sample-collection.csv
+data/bgg_data_documentation.txt
+node_modules/
+.DS_Store
+Thumbs.db

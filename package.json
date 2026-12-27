@@ -1,0 +1,12 @@
+{
+  "name": "gamepicker",
+  "version": "1.0.0",
+  "description": "Offline-capable vanilla HTML/CSS/JS board game night picker with pass-the-phone privacy and deterministic similarity scoring.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build-db": "node scripts/build-db.mjs",
+    "test": "node tests/run-tests.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}
